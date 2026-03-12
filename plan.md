@@ -1,6 +1,6 @@
 ## Plan: Edge Betweenness Visual Explorer
 
-Build a single-page React + TypeScript app (npm) that visualizes Edge Betweenness Centrality on a small directed sample graph, with animated step playback and timeline scrubbing. Design the data model so additional algorithms can be plugged in later without reworking the renderer.
+Build a single-page React + TypeScript app (npm) that visualizes Edge Betweenness Centrality on a small directed sample graph with unweighted edges, with animated step playback and timeline scrubbing. Design the data model so additional algorithms can be plugged in later without reworking the renderer.
 
 **Steps**
 1. Phase 1: Project foundation and graph model
@@ -46,7 +46,19 @@ Build a single-page React + TypeScript app (npm) that visualizes Edge Betweennes
 - Included scope: frontend-only TypeScript implementation, Edge Betweenness algorithm, animated timeline explorer.
 - Excluded for MVP: backend API, all other centrality algorithms, large-graph optimization.
 - Default rendering choice: Cytoscape.js unless later constraints require a custom D3 pipeline.
-- Determinism requirement: fixed traversal/tie order to keep snapshots stable across runs.
+- Determinism requirement: fixed traversal/tie order to keep snapshots stable across runs. The visualization should be the same for each run of the algorithm.
+- Desktop-only. This will not run on small screens or mobile devices.
+
+**Out-of-Scope**
+- No need for more than one algorithm at a time; only one algorithm will be selected.
+- No backend or server will ever be required; front-end only.
+- No need for accessibility, internationalization, or localization at this time.
+
+**Performance**
+Consider these rough performance goals:
+- Snapshot generation under 5 sec for 10 nodes
+- Slider scrub update under 1 sec
+- Playback steady at least 10 fps
 
 **Further Considerations**
 1. Directedness policy: treat sample graph as directed by default for consistency with original algorithm notes.
