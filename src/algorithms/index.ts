@@ -2,11 +2,13 @@
 // Add new algorithms here — no other file needs to change.
 
 import { edgeBetweennessRunner } from './edgeBetweenness';
+import { inDegreeRunner } from './inDegree';
 import type { AlgorithmRunner } from '../models/Snapshot';
 
 export const ALGORITHM_REGISTRY: AlgorithmRunner[] = [
   edgeBetweennessRunner,
-  // Future: add more runners here e.g. pageRankRunner, betweennessRunner, …
+  inDegreeRunner,
+  // Future: add more runners here e.g. outDegreeRunner, pageRankRunner, …
 ];
 
 export function getRunner(id: string): AlgorithmRunner | undefined {
