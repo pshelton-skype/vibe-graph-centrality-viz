@@ -1,0 +1,109 @@
+.container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.6rem 1.25rem;
+  background: #1e1e2e;
+  border-top: 1px solid #313244;
+  flex-wrap: wrap;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.btn {
+  background: #313244;
+  border: 1px solid #45475a;
+  color: #cdd6f4;
+  border-radius: 6px;
+  width: 34px;
+  height: 34px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s;
+}
+
+.btn:hover:not(:disabled) {
+  background: #45475a;
+}
+
+.btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.btnPlay {
+  width: 40px;
+  height: 40px;
+  font-size: 1.05rem;
+  background: #89b4fa;
+  color: #1e1e2e;
+  border-color: #89b4fa;
+  font-weight: 700;
+}
+
+.btnPlay:hover {
+  background: #b4d0fe !important;
+}
+
+.sliderWrapper {
+  flex: 1 1 200px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+}
+
+.sliderTrack {
+  flex: 1;
+  padding: 0 4px;
+}
+
+.stepLabel {
+  font-size: 0.75rem;
+  color: #6c7086;
+  min-width: 24px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.speedSelector {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+.speedLabel {
+  font-size: 0.72rem;
+  color: #6c7086;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.speedBtn {
+  background: #313244;
+  border: 1px solid #45475a;
+  color: #a6adc8;
+  border-radius: 5px;
+  padding: 0.2rem 0.5rem;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.speedBtn:hover {
+  background: #45475a;
+}
+
+.speedBtnActive {
+  background: #45475a;
+  border-color: #89b4fa;
+  color: #89b4fa;
+  font-weight: 700;
+}

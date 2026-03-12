@@ -1,0 +1,162 @@
+.panel {
+  width: 300px;
+  flex-shrink: 0;
+  background: #1e1e2e;
+  border-left: 1px solid #313244;
+  padding: 1rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  font-size: 0.82rem;
+  color: #cdd6f4;
+}
+
+.empty {
+  color: #6c7086;
+  font-style: italic;
+}
+
+.stepHeader {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.stepBadge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #89b4fa;
+}
+
+.title {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #cdd6f4;
+}
+
+.description {
+  margin: 0;
+  color: #a6adc8;
+  line-height: 1.45;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #313244;
+}
+
+.sectionLabel {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #6c7086;
+}
+
+.pairLabel {
+  font-family: monospace;
+  background: #181825;
+  border-radius: 4px;
+  padding: 0.2rem 0.4rem;
+  color: #a6e3a1;
+  font-size: 0.8rem;
+}
+
+.chipRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.chip {
+  padding: 0.15rem 0.45rem;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.chipFrontier {
+  background: #89dceb33;
+  color: #89dceb;
+  border: 1px solid #89dceb66;
+}
+
+.chipVisited {
+  background: #89b4fa22;
+  color: #89b4fa;
+  border: 1px solid #89b4fa44;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.78rem;
+}
+
+.table th {
+  text-align: left;
+  color: #6c7086;
+  font-weight: 600;
+  padding: 0.2rem 0.3rem;
+  border-bottom: 1px solid #313244;
+}
+
+.table td {
+  padding: 0.25rem 0.3rem;
+  vertical-align: middle;
+  color: #cdd6f4;
+}
+
+.table tr:hover td {
+  background: #313244;
+}
+
+.rank {
+  color: #f9e2af;
+  font-weight: 700;
+}
+
+.edgeId {
+  font-family: monospace;
+  color: #f38ba8;
+}
+
+.scoreCell {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.scoreBarTrack {
+  width: 60px;
+  height: 7px;
+  background: #313244;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.scoreBarFill {
+  height: 100%;
+  background: linear-gradient(90deg, #89b4fa, #f38ba8);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+}
+
+.finalNote {
+  background: #1a1a2e;
+  padding: 0.6rem;
+  border-radius: 6px;
+}
+
+.finalText {
+  margin: 0;
+  color: #a6adc8;
+  line-height: 1.4;
+}

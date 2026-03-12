@@ -1,0 +1,40 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  overflow: hidden;
+  background: #181825;
+  color: #cdd6f4;
+  font-family: 'Inter', 'Segoe UI', system-ui, sans-serif;
+}
+
+.header {
+  display: flex;
+  align-items: stretch;
+  flex-shrink: 0;
+  border-bottom: 1px solid #313244;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  padding: 0 1.25rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #89b4fa;
+  white-space: nowrap;
+  border-right: 1px solid #313244;
+  letter-spacing: 0.03em;
+}
+
+.main {
+  display: flex;
+  flex: 1 1 0;
+  min-height: 0;
+  padding: 0.75rem;
+  gap: 0.75rem;
+}
+
+.footer {
+  flex-shrink: 0;
+}
