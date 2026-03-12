@@ -208,7 +208,6 @@ export const betweennessRunner: AlgorithmRunner = {
       )) {
         if (level === 0) continue;
         for (const v of levelNodes) visitedSoFar.add(v);
-        const frontier = new Set(levelNodes);
 
         // Active edges: predecessor → frontier node
         const activeForLevel = new Set<string>();

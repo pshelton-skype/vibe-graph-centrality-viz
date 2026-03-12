@@ -88,8 +88,6 @@ const BRIDGE: GraphDefinition = {
 
 // ─── Helpers ──────────────────────────────────────────────────────────────────
 
-const EPSILON = 1e-9;
-
 function getFinalScore(
   graph: GraphDefinition,
   nodeId: string,

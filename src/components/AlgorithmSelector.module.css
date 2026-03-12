@@ -1,43 +1,75 @@
 .container {
   display: flex;
-  align-items: flex-start;
-  gap: 1.5rem;
-  padding: 0.75rem 1.25rem;
+  flex-direction: column;
   background: #1e1e2e;
   border-bottom: 1px solid #313244;
-  flex-wrap: wrap;
 }
 
-.label {
-  font-size: 0.8rem;
-  font-weight: 600;
-  color: #a6adc8;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  margin-top: 0.2rem;
-  white-space: nowrap;
+/* ── Top row: radio buttons spread left-to-right ─────────────────────────── */
+.radioRow {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.5rem 1rem 0;
+  flex-wrap: nowrap;
+  overflow-x: auto;
 }
 
+/* ── Bottom row: description ─────────────────────────────────────────────── */
+.descRow {
+  padding: 0.3rem 1rem 0.5rem;
+  min-height: 1.6rem;
+  border-top: 1px solid #313244;
+}
+
+/* ── Radio chips ────────────────────────────────────────────────────────── */
 .radioLabel {
   display: flex;
-  align-items: baseline;
-  gap: 0.4rem;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
   cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.12s;
+  flex-shrink: 0;
+}
+
+.radioLabel:hover {
+  background: #313244;
+}
+
+.radioLabelActive {
+  background: #2a2b3d;
 }
 
 .radioLabel input[type='radio'] {
   accent-color: #89b4fa;
   cursor: pointer;
+  flex-shrink: 0;
 }
 
 .algName {
-  font-size: 0.9rem;
-  font-weight: 600;
+  font-size: 0.82rem;
+  font-weight: 500;
   color: #cdd6f4;
 }
 
-.algDesc {
-  font-size: 0.75rem;
-  color: #6c7086;
-  max-width: 380px;
+.radioLabelActive .algName {
+  color: #89b4fa;
+  font-weight: 600;
+}
+
+/* ── Description text ─────────────────────────────────────────────────── */
+.descText {
+  font-size: 0.8rem;
+  line-height: 1.5;
+  color: #a6adc8;
+}
+
+.descPlaceholder {
+  font-size: 0.8rem;
+  color: #45475a;
+  font-style: italic;
 }
